@@ -24,6 +24,6 @@ The prototype uses a GWS PG-03 gyroscope for angular-rate feedback. A PIC18F4520
 
 The prototype maintained its upright equilibrium in undisturbed tests. After an external push, it lost balance and the motor command reached saturation. These tests exposed a limitation in disturbance recovery that was not apparent from upright operation alone.
 
-![Two-wheeled prototype on the floor during the disturbance-rejection test](two-wheeled%20robot.png)
+![Two-wheeled prototype on the floor during the disturbance-rejection test](two-wheeled_robot.png)
 
 Proposed improvements include calibrating the gyroscope bias at startup, combining gyroscope and accelerometer measurements with a Kalman filter to limit pitch-estimation drift, and adding integral anti-windup for operation at the motor limits. Further work includes tuning the gains on the prototype and investigating nonlinear control to enlarge the region of attraction around the upright equilibrium.
