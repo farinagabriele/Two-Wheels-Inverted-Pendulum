@@ -6,7 +6,7 @@ The inverted pendulum on a cart is a foundational benchmark for underactuated me
 A self-balancing two-wheeled robot is a natural extension of this benchmark to a practical problem in mobile robotics. As the chassis begins to tip, the motors drive the wheels under its center of mass to recover balance. The same wheel motion also changes the robot's position. In this Digital Control Systems project at Sapienza University of Rome, we study that coupling through mathematical modeling, simulation, and experiments on a physical prototype.
 
 
-![Self-balancing two-wheeled prototype on the laboratory bench](group_pic.png)
+![Self-balancing two-wheeled prototype on the laboratory bench](group_pic.jpeg)
 
 ## Modeling and control
 
